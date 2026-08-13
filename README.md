@@ -1,6 +1,6 @@
 ### Hi, I'm Sandesh Oli 👋
 
-MSc Computer Science & Engineering student focused on **cybersecurity** and **full-stack development**, based in Copenhagen, Denmark.
+MSc Computer Science & Engineering student focused on **cybersecurity** and **full-stack development**
 
 **Tech I work with:** JavaScript, Python, PHP, HTML/CSS
 
