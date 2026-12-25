@@ -1,8 +1,6 @@
 ### Hi, I'm Sandesh Oli 👋
 
-MSc Computer Science & Engineering student focused on **cybersecurity** and **full-stack development**
-
-**Tech I work with:** JavaScript, Python, PHP, HTML/CSS
+MSc Computer Science & Engineering student focused on **AI** | **cybersecurity** and **full-stack development**
 
 **Featured projects:**
 - [myportfolio](https://github.com/sandesholi365/myportfolio) — my personal portfolio site
